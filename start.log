@@ -1,0 +1,9 @@
+
+> testpilot@0.1.0 start
+> next start
+
+▲ Next.js 16.4.6
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.53:3000
+✓ Ready in 218ms
+✓ Running next.config.ts took 44ms
