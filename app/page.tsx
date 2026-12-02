@@ -45,7 +45,7 @@ export default function Home() {
   return (
     <main className="container">
       <header className="header">
-        <h1>TextPilot</h1>
+        <h1>TextPilot SaaS</h1>
         <span>Smart Text Analytics</span>
       </header>
 
