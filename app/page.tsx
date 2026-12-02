@@ -50,7 +50,7 @@ export default function Home() {
       </header>
 
       <section className="panel">
-        <h2>在线文本分析工具</h2>
+        <h2>My First Production SaaS</h2>
         <p>输入文本，快速获得详细统计结果。</p>
 
         <textarea
